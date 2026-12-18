@@ -1,0 +1,56 @@
+Week3:
+
+storageState
+selectors
+dropdowns
+assertions
+typescript
+
+Q1: When do you get a Strict Mode Violation in Playwright? What are the causes and how do you 
+fix it?
+
+
+Q2. How do you prioritize locator strategies in Playwright? What is your order of preference between
+ Playwright locators, CSS selectors, and XPath ?
+
+
+Q3. How do you handle different types of dropdowns in Playwright, and what is the difference between handling 
+standard and custom dropdowns?
+
+standard dropdown-select tag
+
+selectOption()
+1. value
+2. label
+3. index
+
+custom dropdown-
+Ex: div -click() action.
+
+Q4. Imagine there are 2 functions in playwright to enter a value in textbox, one is type and another
+ one is fill. When to use what?
+
+
+ type()
+ fill()
+
+
+Q5. How would you select a dropdown option that becomes visible only after hovering over another element?
+
+Q6. If a dropdown option is hidden behind a scrollable container. How will you select it?
+
+Q7. Your dropdown options load only after you type 3 characters in an input field. How do you automate 
+this?
+
+Q8. How do you select multiple options in a standard <select multiple> element?
+
+Q9. Write a reusable function that takes a Playwright 'locator' as an input and returns 'true' if the element is
+ both visible and enabled, otherwise returns 'false'
+
+Q10. How do you validate the CSS properties of a web element in Playwright using the toHaveCSS() assertion? 
+Give an example to verify the background color of an element
+
+Q11. What is the difference between storageState and Persistent Context?
+
+
+
